@@ -1,0 +1,3 @@
+Welcome to the zulu-docs wiki!
+
+First of all, thank you for purchasing this theme. We prepared a throughout documentation to make your experience as pleasant as possible. We tried to cover every aspect of this theme, however, if you still have any questions or need clarification, feel free to contact us via item's support tab or [user's page contact form](http://themeforest.net/user/pimmey?rel=pimmey#contact).
