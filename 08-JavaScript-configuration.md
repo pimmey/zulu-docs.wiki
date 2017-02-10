@@ -1,0 +1,2 @@
+## JavaScript configuration
+There's a config file - `assets/js/config.js`. It allows you to modify the [Toast](http://materializecss.com/dialogs.html) messages and their dismissal time. Its contents are being used in the main script file.
