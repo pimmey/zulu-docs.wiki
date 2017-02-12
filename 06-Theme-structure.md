@@ -6,7 +6,7 @@ The theme is using the following structure:
     <head>
         <!-- meta information, stylesheets, icons, title -->
     </head>
-    <body>
+    <body data-hsb="0 90 50"> <!-- note the `data-hsb` attribute, it's needed for the background -->
         <!-- remaining web-site: nav, sections, modals and footer -->
         <!-- scripts go after the main container and just before the closing body tag -->
     </body>
@@ -24,7 +24,7 @@ The head tag includes a lot of important tags, like:
 - The [`<title>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/title) tag
 
 ## body
-Body includes all of your site elements, like navigation, sections, modals and footer.
+Body includes all of your site elements, like navigation, sections, modals and footer. This element is also required to have a `data-hsb` attribute with 3 numeric values separated by spaces in order for the animated background to work. This will actually be the background-color as well as a starting point for all of the circles' background colours. You can use any of the colour pickers to convert HEX or any other colour value to HSB, e.g. http://rgb.to.
 
 ## Navigation
 This template's navigation bar has the following structure:
