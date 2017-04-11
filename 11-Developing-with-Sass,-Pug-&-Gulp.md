@@ -8,7 +8,7 @@ The theme was programmed using two wonderful technologies - [Sass](http://sass-l
 ### Sass
 > Sass is the most mature, stable, and powerful professional grade CSS extension language in the world.
 
-Writing styles with Sass is a pure pleasure. We've structured Zulu's components to make them easily accessible and editable. The main file is `zulu.scss`, which contains `@import`s from all of the components, like common styles, buttons, modals, etc.
+Writing styles with Sass is a pure pleasure. We've structured nana's components to make them easily accessible and editable. The main file is `nana.scss`, which contains `@import`s from all of the components, like common styles, buttons, modals, etc.
 
 #### Bourbon
 > A simple and lightweight mixin library for Sass.
@@ -54,8 +54,8 @@ There's a number of plugins Gulp uses to run the required tasks, you can see tho
 #### Tasks
 The tasks themselves are pretty self-explanatory, we've also made sure to comment the file properly. There are:
 - `gulp` (default) to run `gulp sass`, `gulp pug` and `gulp watch`
-- `gulp sass` to build `zulu.css` from `zulu.scss`, as well as compile `linea.css` from `linea.scss`, using source maps
-- `gulp min:css` to create `zulu.min.css` and `lines.min.css`, which are optimised with cssnano and css-mqpacker. The file is placed in `assets/build/` directory. **Note**: This command depends on `gulp sass`, run it first
+- `gulp sass` to build `nana.css` from `nana.scss`, as well as compile `linea.css` from `linea.scss`, using source maps
+- `gulp min:css` to create `nana.min.css` and `lines.min.css`, which are optimised with cssnano and css-mqpacker. The file is placed in `assets/build/` directory. **Note**: This command depends on `gulp sass`, run it first
 - `gulp pug` to build the html files. You need to specify which files you want to compile. This task also beautifies the html, making it more readable and easier to modify
 - `gulp watch` that watches for the changes in your scss files, as well as pug files and runs appropriate commands (`sass` and `pug`) accordingly
 - `gulp imagemin` to optimise the images found in `assets/images/` directory
